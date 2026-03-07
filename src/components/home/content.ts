@@ -1,9 +1,9 @@
 import type { FooterLinkGroup, HeroContent, NavItem, Project } from "./types";
 
 export const navItems: NavItem[] = [
+  { label: "Home", href: "/" },
   { label: "Gallery", href: "/gallery" },
   { label: "About", href: "/about" },
-  { label: "Process", href: "#process" },
   { label: "Contact", href: "/contact" },
 ];
 

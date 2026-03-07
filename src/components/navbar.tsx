@@ -1,34 +1,34 @@
+"use client"
 import Link from "next/link";
 import { navItems } from "./home/content";
 import { Logo } from "./home/logo";
+import { usePathname } from "next/navigation";
 
 export function Navbar() {
+
+  const pathname = usePathname()
+
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-[#120b1f]/90 backdrop-blur">
-      <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-4 md:px-8">
+      <nav className="mx-auto flex w-full max-w-6xl items-center justify-between px-2 py-4 md:px-8">
         <Link href="/" aria-label="Vaishali Art Home">
           <Logo />
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <div className="items-center gap-2 md:gap-8 flex">
           {navItems.map((item) => (
             <Link
               key={item.label}
               href={item.href}
-              className="text-sm font-medium text-violet-100/85 transition hover:text-white"
+              className={`text-sm transition ${pathname === item.href ?  "text-violet-400 hover:text-violet-500" : "text-violet-100/85  hover:text-white "} `}
             >
               {item.label}
             </Link>
           ))}
-        </nav>
+        </div>
 
-        <Link
-          href="/contact"
-          className="rounded-full border border-violet-300/25 bg-violet-500/25 px-5 py-2 text-sm font-semibold text-white transition hover:bg-violet-500/40"
-        >
-          Hire Me
-        </Link>
-      </div>
+
+      </nav>
     </header>
   );
 }

@@ -37,13 +37,13 @@ export default function RootLayout({
       lang="en"
       className={cn("font-sans", figtree.variable, playfair.variable)}
     >
-      <Navbar />
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+      <Navbar />
         {children}
-      </body>
       <Footer />
+      </body>
     </html>
   );
 }

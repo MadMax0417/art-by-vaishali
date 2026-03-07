@@ -19,7 +19,7 @@ export function Logo({ inverted = false }: LogoProps) {
           inverted ? "text-white" : "text-violet-50"
         }`}
       >
-        Vaishali Art
+        Art By Vaishali
       </span>
     </div>
   );
