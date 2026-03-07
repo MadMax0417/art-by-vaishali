@@ -32,11 +32,17 @@ export function ContactMainSection() {
             <span className="text-xs font-semibold uppercase tracking-[0.16em] text-violet-950/70">
               Subject
             </span>
-            <select className="w-full rounded-2xl border border-violet-100/10 bg-[#1a2b48] px-4 py-3 text-white focus:outline-none">
+            <input
+                type="subject"
+                placeholder="Enter your subject"
+                className="w-full rounded-2xl border border-violet-100/10 bg-[#1a2b48] px-4 py-3 text-white placeholder:text-white/40 focus:outline-none"
+              />
+
+            {/* <select className="w-full rounded-2xl border border-violet-100/10 bg-[#1a2b48] px-4 py-3 text-white focus:outline-none">
               <option>Custom Commission</option>
               <option>Residential Mural</option>
               <option>Commercial Project</option>
-            </select>
+            </select> */}
           </label>
 
           <label className="mt-5 block space-y-2">
@@ -94,7 +100,7 @@ export function ContactMainSection() {
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-violet-300/80">
               Based In
             </p>
-            <h3 className="mt-2 text-4xl font-semibold text-white">Mumbai, India</h3>
+            <h3 className="mt-2 text-3xl font-semibold text-white">Mumbai, India</h3>
             <p className="mt-2 text-violet-100/70">
               Available for international shipping and commissions
             </p>

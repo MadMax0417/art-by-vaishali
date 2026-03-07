@@ -27,12 +27,12 @@ export function HeroSection() {
             >
               {heroContent.primaryCta} <span aria-hidden>→</span>
             </Link>
-            <a
+            {/* <a
               href="#process"
               className="rounded-xl border border-white/20 bg-white/5 px-7 py-3 text-md font-bold text-white transition hover:bg-white/10"
             >
               {heroContent.secondaryCta}
-            </a>
+            </a> */}
           </div>
         </div>
 

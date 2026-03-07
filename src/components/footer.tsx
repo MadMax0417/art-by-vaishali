@@ -11,14 +11,15 @@ export function Footer () {
             Creating unique, hand-painted wall murals that transform living and
             working environments into inspiring spaces.
           </p>
-          <div className="mt-6 flex gap-3 text-xs text-violet-100">
+    {/* Social links here :  TODO */}
+          {/* <div className="mt-6 flex gap-3 text-xs text-violet-100">
             <span className="grid size-8 place-items-center rounded-full border border-white/20">
               in
             </span>
             <span className="grid size-8 place-items-center rounded-full border border-white/20">
               @
             </span>
-          </div>
+          </div> */}
         </div>
 
         {footerGroups.map((group) => (
@@ -41,12 +42,12 @@ export function Footer () {
       </div>
 
       <div className="mx-auto mt-14 flex w-full max-w-6xl flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-7 text-xs text-violet-100/60">
-        <p>© 2026 Vaishali Art. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} {" "} Vaishali Art. All rights reserved.</p>
         <div className="flex gap-5">
-          <a href="#" className="hover:text-violet-100">
+          <a href="/privacy" className="hover:text-violet-100">
             Privacy Policy
           </a>
-          <a href="#" className="hover:text-violet-100">
+          <a href="/terms" className="hover:text-violet-100">
             Terms of Service
           </a>
         </div>

@@ -43,16 +43,17 @@ export const footerGroups: FooterLinkGroup[] = [
   {
     title: "Quick Links",
     links: [
+      { label: "Home", href: "/" },
+      { label: "About", href: "/about" },
       { label: "Portfolio", href: "/gallery" },
-      { label: "Service Packages", href: "#" },
-      { label: "Design Process", href: "#process" },
-      { label: "FAQs", href: "#" },
+      { label: "Contact", href: "/contact" },
     ],
   },
   {
     title: "Contact",
     links: [
-      { label: "Studio 42, Art District", href: "#" },
+      // { label: "Studio 42, Art District", href: "#" },
+      { label: "Email: 1W8Wl@example.com", href: "mailto:1W8Wl@example.com" },
       { label: "+1 (555) 000-0000", href: "tel:+15550000000" },
     ],
   },

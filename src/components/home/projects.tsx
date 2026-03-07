@@ -30,13 +30,14 @@ function ProjectCard({
           <h3 className="font-display mt-1 text-3xl text-white">{title}</h3>
         </div>
       </DialogTrigger>
-      <DialogContent className="max-w-4xl border-white/15 bg-[#1a102b] p-3 sm:max-w-4xl">
+      {/* Opens Models */}
+      {/* <DialogContent className="max-w-4xl border-white/15 bg-[#1a102b] p-3 sm:max-w-4xl">
         <DialogTitle className="sr-only">{title}</DialogTitle>
         <div
           className="h-[70vh] w-full rounded-2xl border border-white/20"
           style={{ background: gradient }}
         />
-      </DialogContent>
+      </DialogContent> */}
     </Dialog>
   );
 }

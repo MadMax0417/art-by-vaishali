@@ -10,7 +10,6 @@ export function HomePage() {
       <main>
         <HeroSection />
         <ProjectsSection />
-        <ProcessSection />
         <CtaBanner />
       </main>
 

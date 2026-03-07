@@ -14,10 +14,10 @@ export const galleryNavItems: GalleryNavItem[] = [
 
 export const galleryCategories: GalleryCategory[] = [
   { label: "All Projects", active: true },
-  { label: "Floral & Botanical" },
-  { label: "Abstract Geometry" },
-  { label: "Commercial Spaces" },
-  { label: "Residential" },
+  // { label: "Floral & Botanical" },
+  // { label: "Abstract Geometry" },
+  // { label: "Commercial Spaces" },
+  // { label: "Residential" },
 ];
 
 export const artworks: Artwork[] = [
